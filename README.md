@@ -7,7 +7,6 @@ Learning, building, improving.
 
 💻 Languages: Java | Python | C | C# | JavaScript | PHP
 
-
 🌐 Frontend: Angular | HTML | CSS | Bootstrap
 
 ⚙️ Backend: .NET | Node.js | Laravel
@@ -21,4 +20,3 @@ Learning, building, improving.
 
 
 
-📫 Connect with me on LinkedIn> https://www.linkedin.com/in/vanesa-purdea-73a229248/
